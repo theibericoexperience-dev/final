@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ibero — Landing (beta)</title>
+  <link rel="stylesheet" href="/landing/styles.css">
+  <script defer src="/landing/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="center-menu">
+      <button class="menu-btn">open tours</button>
+      <button class="menu-btn">ibero</button>
+      <button class="menu-btn">behind</button>
+    </nav>
+
+    <div class="user-panel">
+      <div class="avatar" title="User"></div>
+      <div class="user-actions">
+        <button class="small">Log in</button>
+        <button class="small primary">Book</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="hero">
+    <video id="bgvideo" class="bgvideo" autoplay muted loop playsinline>
+      <!-- filename contains special character (ç) - use percent-encoding in URL -->
+      <source src="/PUBLIC/LANDING/GRA%C3%A7A-IBERO-LANDING.MP4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <div class="hero-overlay">
+      <h1>Welcome to Ibero</h1>
+      <p class="lead">A short beta landing with full-screen video background.</p>
+      <div class="hero-cta">
+        <button id="muteToggle">Mute</button>
+        <button id="playToggle">Pause</button>
+        <!-- demo button to open modal -->
+        <button id="openModalBtn">Open Modal</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Simple modal used by the demo/interactive map etc. -->
+  <div id="demoModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <div class="modal-body">
+        <h2>Demo modal</h2>
+        <p>This modal will pause the landing video while open and resume when closed.</p>
+      </div>
+      <div class="modal-footer">
+        <button data-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

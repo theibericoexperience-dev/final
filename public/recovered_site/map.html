@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ibero — Map (recovered)</title>
+  <link rel="stylesheet" href="/recovered_site/css/styles.css">
+  <style>
+    /* Ensure iframe content fills its container and has no default margins */
+    html, body { height: 100%; margin: 0; }
+    .map-layout { height: 100%; margin: 0; }
+    #map { height: 100%; width: 100%; }
+  </style>
+  <!-- Leaflet CDN for simple interactive map (no install) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <main class="content container">
+    <div class="map-layout">
+      <div id="map" style="border-radius:8px;overflow:hidden;width:100%"></div>
+    </div>
+  </main>
+
+  <!-- footer removed as requested -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/recovered_site/js/map.js"></script>
+  </body>
+  </html>

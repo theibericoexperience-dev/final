@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Auto-generated architecture diagram (Fase 2B).
+  Keep it simple + referential: UI routes/components -> domain wrappers -> /api endpoints.
+  Update alongside docs/architecture.md.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <style>
+      .title{font:700 22px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; fill:#0f172a}
+      .subtitle{font:400 13px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; fill:#334155}
+      .h{font:700 14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; fill:#0f172a}
+      .t{font:400 12px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; fill:#0f172a}
+      .muted{fill:#475569}
+      .box{fill:#ffffff; stroke:#cbd5e1; stroke-width:1.5; rx:14; ry:14}
+      .box2{fill:#f8fafc; stroke:#cbd5e1; stroke-width:1.5; rx:14; ry:14}
+      .api{fill:#0b1220; stroke:#0b1220; rx:14; ry:14}
+      .apiText{font:600 12px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; fill:#e2e8f0}
+      .arrow{stroke:#334155; stroke-width:2; fill:none; marker-end:url(#m)}
+      .arrow2{stroke:#64748b; stroke-width:2; fill:none; marker-end:url(#m)}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#334155" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="720" fill="#ffffff"/>
+
+  <text x="40" y="48" class="title">IBERO — Arquitectura (Fase 2B)</text>
+  <text x="40" y="72" class="subtitle">UI (Panel/Tour/Components) → Domain wrappers (lib/domain/**) → Endpoints internos (/api/*) | Fecha: 2026-01-08</text>
+
+  <!-- Left column: UI -->
+  <rect x="40" y="110" width="330" height="240" class="box"/>
+  <text x="60" y="140" class="h">UI routes</text>
+  <text x="60" y="168" class="t">/panel</text>
+  <text x="60" y="190" class="t">/panel/orders</text>
+  <text x="60" y="212" class="t">/tour/[id]</text>
+
+  <rect x="40" y="370" width="330" height="280" class="box"/>
+  <text x="60" y="400" class="h">UI components (samples)</text>
+  <text x="60" y="428" class="t">components/reservation/ReservationTab.tsx</text>
+  <text x="60" y="450" class="t">components/EcosystemContent.tsx</text>
+  <text x="60" y="472" class="t">components/TourCreator.tsx</text>
+  <text x="60" y="494" class="t muted">(Tour legacy fetch comments kept for reversibility)</text>
+
+  <!-- Middle column: Domain wrappers -->
+  <rect x="440" y="110" width="360" height="540" class="box2"/>
+  <text x="460" y="140" class="h">Domain wrappers (official)</text>
+
+  <rect x="460" y="170" width="320" height="68" class="box"/>
+  <text x="480" y="196" class="t">lib/domain/orders/api.ts</text>
+  <text x="480" y="216" class="t muted">listOrders(), createOrder()</text>
+
+  <rect x="460" y="260" width="320" height="68" class="box"/>
+  <text x="480" y="286" class="t">lib/domain/payments/api.ts</text>
+  <text x="480" y="306" class="t muted">createCheckoutSession()</text>
+
+  <rect x="460" y="350" width="320" height="68" class="box"/>
+  <text x="480" y="376" class="t">lib/domain/profile/api.ts</text>
+  <text x="480" y="396" class="t muted">getUserProfile(), patchUserProfile()</text>
+
+  <rect x="460" y="440" width="320" height="68" class="box"/>
+  <text x="480" y="466" class="t">lib/domain/media/api.ts</text>
+  <text x="480" y="486" class="t muted">getTourMedia(path)</text>
+
+  <rect x="460" y="530" width="320" height="84" class="box"/>
+  <text x="480" y="556" class="t">lib/domain/tourOrder/api.ts</text>
+  <text x="480" y="576" class="t muted">createTourOrder()</text>
+  <text x="480" y="596" class="t muted">(wraps legacy /api/tour-order 410)</text>
+
+  <!-- Right column: APIs -->
+  <rect x="850" y="110" width="310" height="540" class="box"/>
+  <text x="870" y="140" class="h">Internal API endpoints</text>
+
+  <rect x="870" y="170" width="270" height="42" class="api"/>
+  <text x="885" y="196" class="apiText">/api/orders (GET/POST)</text>
+
+  <rect x="870" y="225" width="270" height="42" class="api"/>
+  <text x="885" y="251" class="apiText">/api/payments/create-checkout-session</text>
+
+  <rect x="870" y="280" width="270" height="42" class="api"/>
+  <text x="885" y="306" class="apiText">/api/payments/webhook</text>
+
+  <rect x="870" y="335" width="270" height="42" class="api"/>
+  <text x="885" y="361" class="apiText">/api/user/profile (GET/PATCH)</text>
+
+  <rect x="870" y="390" width="270" height="42" class="api"/>
+  <text x="885" y="416" class="apiText">/api/media/list (GET)</text>
+
+  <rect x="870" y="445" width="270" height="42" class="api"/>
+  <text x="885" y="471" class="apiText">/api/tour-order (POST) — 410</text>
+
+  <!-- Arrows: UI to wrappers -->
+  <path class="arrow" d="M370 175 C405 175, 410 200, 440 204" />
+  <path class="arrow" d="M370 197 C405 197, 410 205, 440 204" />
+
+  <path class="arrow" d="M370 219 C405 219, 415 240, 440 474" />
+
+  <path class="arrow2" d="M370 430 C405 430, 420 430, 440 204" />
+  <path class="arrow2" d="M370 452 C405 452, 420 452, 440 474" />
+  <path class="arrow2" d="M370 474 C405 474, 420 500, 440 572" />
+
+  <!-- Arrows: wrappers to API -->
+  <path class="arrow" d="M780 204 C820 204, 830 190, 870 191" />
+  <path class="arrow" d="M780 294 C820 294, 830 245, 870 246" />
+  <path class="arrow" d="M780 384 C820 384, 830 355, 870 356" />
+  <path class="arrow" d="M780 474 C820 474, 830 410, 870 411" />
+  <path class="arrow" d="M780 572 C820 572, 830 465, 870 466" />
+
+  <!-- Bottom: legacy isolation -->
+  <rect x="40" y="664" width="1120" height="36" class="box2"/>
+  <text x="60" y="688" class="t">Legacy aislado: `lib/_archive/api/orders.ts` (// LEGACY). Evitar imports nuevos; usar wrappers en `lib/domain/**`.</text>
+</svg>

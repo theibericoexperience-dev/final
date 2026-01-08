@@ -1,0 +1,105 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"args": [],
+			"problemMatcher": [
+				"$tsc"
+			],
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		},
+		{
+			"label": "next-build-check",
+			"type": "shell",
+			"command": "cd /home/Rjmenaya/IBERO && npm run build -- --no-lint",
+			"group": "build"
+		}
+	]
+}
